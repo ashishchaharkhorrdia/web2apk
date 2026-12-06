@@ -1,0 +1,6 @@
+{
+  "name": "Ashish Chahar App",
+  "description": "Official native Android application wrapper for https://ashish-chahar.netlify.app/",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
