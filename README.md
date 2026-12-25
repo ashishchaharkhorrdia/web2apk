@@ -1,6 +1,6 @@
 # Ashish Chahar - Native Android App Wrapper
 <div>
-  <img sre="logo.png" alt="logo" width="140">
+  <img src="logo.png" alt="logo" width="140">
   <img src="logo2.webp" width="320">
 </div>
 
